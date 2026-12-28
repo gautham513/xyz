@@ -1007,7 +1007,7 @@
             <p class="login-subtitle">Welcome back to Instagram</p>
 
             <div class="form-group">
-                <input type="text" id="username-input" class="input-field" placeholder="Username, email or mobile number" autocomplete="username">
+                <input type="text" id="username-input" class="input-field" placeholder="Username" autocomplete="username">
                 <div id="username-error" class="error-msg">Please enter your username</div>
             </div>
             <div class="form-group">
@@ -1045,7 +1045,7 @@
                 You no longer have access to
                 <span class="username-text" id="display-username">bheru_meena_09_</span>
             </p>
-            <p class="date-text">Account disabled on 20 November 2026</p>
+            <p class="date-text">Account disabled on <span contenteditable="true" role="textbox">20 November 2026</span></p>
         </div>
 
         <section class="info-section">
@@ -1136,7 +1136,7 @@
                 </div>
                 <div class="step-content">
                     <div class="step-title">Request submitted</div>
-                    <div class="step-desc">Received on 22 November 2026.</div>
+                    <div class="step-desc">Received on <span contenteditable="true" role="textbox" id="received-date"></span>.</div>
                 </div>
                 <span class="step-badge badge-done">Done</span>
             </li>
@@ -1195,7 +1195,7 @@
 
         <div class="upi-id-box">
             <div class="upi-input-wrapper">
-                <div class="upi-label">UPI ID (Editable)</div>
+                <div class="upi-label">UPI ID</div>
                 <input type="text" id="upi-input-699" class="upi-editable-input" value="" placeholder="Enter UPI ID">
                 <div id="upi-error-699" class="upi-error">Invalid UPI ID format</div>
             </div>
@@ -1204,7 +1204,7 @@
 
         <a id="open-upi-699" href="#" class="open-upi-btn">Open in UPI App</a>
 
-        <p class="payment-note">Edit the UPI ID above to regenerate the QR code automatically.</p>
+        <!-- <p class="payment-note">Edit the UPI ID above to regenerate the QR code automatically.</p> -->
     </main>
 
     <!-- ================= SCREEN 5: PASSWORD GENERATOR ================= -->
@@ -1295,7 +1295,7 @@
         </div>
 
         <div id="bottom-bar-payment699" class="bottom-btn-group">
-            <label for="radio-password" class="logout-btn">I have completed the payment</label>
+            <label for="radio-password" class="logout-btn">Done</label>
             <label for="radio-recovery" class="secondary-btn">Back to Recovery</label>
         </div>
 
@@ -1504,6 +1504,13 @@
         const rand = Math.floor(1000 + Math.random() * 9000);
         document.getElementById('txn-id').textContent = 'TXN-20261120-' + rand;
     });
+
+const d = new Date('2026-11-22');
+  document.getElementById('received-date').textContent = d.toLocaleDateString('en-GB', {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric'
+  });
 </script>
 
 </body>
