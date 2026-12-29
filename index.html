@@ -68,14 +68,14 @@
             border-radius: 1px;
         }
 
-        /* ================= PURE CSS SCREEN SWITCHING + TRANSITIONS ================= */
+        /* ================= PURE CSS SCREEN SWITCHING ================= */
         .screen-radio { display: none; }
 
         .screen {
             display: none;
             flex: 1;
             overflow-y: auto;
-            padding: 16px 20px 16px 20px;
+            padding: 16px 20px;
             animation: fadeSlide 0.25s ease-out;
         }
 
@@ -117,26 +117,9 @@
         #radio-success:checked ~ .mobile-wrapper #bottom-bar-success { display: flex; }
 
         /* ================= LOGIN SCREEN ================= */
-        .login-container {
-            width: 100%;
-            max-width: 360px;
-            margin: 0 auto;
-        }
-
-        .login-title {
-            font-size: 24px;
-            font-weight: 700;
-            text-align: center;
-            margin-bottom: 6px;
-        }
-
-        .login-subtitle {
-            font-size: 14px;
-            color: #a8a8a8;
-            text-align: center;
-            margin-bottom: 24px;
-        }
-
+        .login-container { width: 100%; max-width: 360px; margin: 0 auto; }
+        .login-title { font-size: 24px; font-weight: 700; text-align: center; margin-bottom: 6px; }
+        .login-subtitle { font-size: 14px; color: #a8a8a8; text-align: center; margin-bottom: 24px; }
         .form-group { margin-bottom: 14px; position: relative; }
 
         .input-field {
@@ -150,781 +133,328 @@
             outline: none;
             transition: border-color 0.2s;
         }
-
         .input-field::placeholder { color: #777777; }
         .input-field:focus { border-color: #6b8afd; }
         .input-field.error { border-color: #ff4d4d; }
 
-        .error-msg {
-            font-size: 12px;
-            color: #ff4d4d;
-            margin-top: 4px;
-            display: none;
-        }
-
+        .error-msg { font-size: 12px; color: #ff4d4d; margin-top: 4px; display: none; }
         .toggle-password {
-            position: absolute;
-            right: 12px;
-            top: 13px;
-            font-size: 13px;
-            color: #6b8afd;
-            cursor: pointer;
-            user-select: none;
-            font-weight: 600;
+            position: absolute; right: 12px; top: 13px; font-size: 13px;
+            color: #6b8afd; cursor: pointer; user-select: none; font-weight: 600;
         }
-
         .forgot-password {
-            display: block;
-            text-align: right;
-            font-size: 13px;
-            color: #6b8afd;
-            text-decoration: none;
-            margin-top: 6px;
-            margin-bottom: 20px;
+            display: block; text-align: right; font-size: 13px; color: #6b8afd;
+            text-decoration: none; margin-top: 6px; margin-bottom: 20px;
         }
-
         .login-btn {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            width: 100%;
-            background-color: #4d5bf9;
-            color: #ffffff;
-            border: none;
-            border-radius: 12px;
-            padding: 14px;
-            font-size: 16px;
-            font-weight: 600;
-            cursor: pointer;
-            margin-bottom: 20px;
-            user-select: none;
+            display: flex; align-items: center; justify-content: center; gap: 8px;
+            width: 100%; background-color: #4d5bf9; color: #ffffff; border: none;
+            border-radius: 12px; padding: 14px; font-size: 16px; font-weight: 600;
+            cursor: pointer; margin-bottom: 20px; user-select: none;
             transition: transform 0.1s, background-color 0.2s;
         }
-
-        .login-btn:active, .logout-btn:active, .secondary-btn:active {
-            transform: scale(0.97);
-        }
+        .login-btn:active, .logout-btn:active, .secondary-btn:active { transform: scale(0.97); }
 
         .spinner {
-            width: 16px;
-            height: 16px;
-            border: 2px solid rgba(255,255,255,0.3);
-            border-top-color: #ffffff;
-            border-radius: 50%;
-            animation: spin 0.7s linear infinite;
-            display: none;
+            width: 16px; height: 16px; border: 2px solid rgba(255,255,255,0.3);
+            border-top-color: #ffffff; border-radius: 50%;
+            animation: spin 0.7s linear infinite; display: none;
         }
-
-        @keyframes spin {
-            to { transform: rotate(360deg); }
-        }
+        @keyframes spin { to { transform: rotate(360deg); } }
 
         .or-divider {
-            display: flex;
-            align-items: center;
-            margin-bottom: 20px;
-            color: #777777;
-            font-size: 13px;
+            display: flex; align-items: center; margin-bottom: 20px;
+            color: #777777; font-size: 13px;
         }
-
-        .or-divider::before,
-        .or-divider::after {
-            content: '';
-            flex: 1;
-            height: 1px;
-            background-color: #262626;
+        .or-divider::before, .or-divider::after {
+            content: ''; flex: 1; height: 1px; background-color: #262626;
         }
-
         .or-divider span { padding: 0 12px; }
-
-        .signup-link {
-            text-align: center;
-            font-size: 14px;
-            color: #a8a8a8;
-        }
-
-        .signup-link a {
-            color: #6b8afd;
-            text-decoration: none;
-            font-weight: 500;
-        }
+        .signup-link { text-align: center; font-size: 14px; color: #a8a8a8; }
+        .signup-link a { color: #6b8afd; text-decoration: none; font-weight: 500; }
 
         /* ================= SCREEN 2: DISABLED ================= */
-        .profile-section {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            margin-bottom: 18px;
-        }
-
+        .profile-section { display: flex; flex-direction: column; align-items: center; text-align: center; margin-bottom: 18px; }
         .avatar-wrapper {
-            width: 88px;
-            height: 88px;
-            border-radius: 50%;
-            margin-bottom: 14px;
-            overflow: hidden;
-            background-color: #d8d8d8;
-            position: relative;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+            width: 88px; height: 88px; border-radius: 50%; margin-bottom: 14px;
+            overflow: hidden; background-color: #d8d8d8; position: relative;
+            display: flex; align-items: center; justify-content: center;
         }
-
-        /* Shimmer Loader */
         .shimmer {
-            position: absolute;
-            inset: 0;
+            position: absolute; inset: 0;
             background: linear-gradient(90deg, #c8c8c8 25%, #e8e8e8 50%, #c8c8c8 75%);
-            background-size: 200% 100%;
-            animation: shimmerAnim 1.2s infinite;
-            display: none;
-            z-index: 2;
+            background-size: 200% 100%; animation: shimmerAnim 1.2s infinite;
+            display: none; z-index: 2;
         }
-
         .shimmer.active { display: block; }
-
-        @keyframes shimmerAnim {
-            0% { background-position: 200% 0; }
-            100% { background-position: -200% 0; }
-        }
-
+        @keyframes shimmerAnim { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
         .avatar-svg { width: 100%; height: 100%; }
-
         .avatar-img {
-            position: absolute;
-            inset: 0;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: none;
-            z-index: 1;
+            position: absolute; inset: 0; width: 100%; height: 100%;
+            object-fit: cover; display: none; z-index: 1;
         }
-
         .avatar-img.loaded { display: block; }
 
-        .main-title {
-            font-size: 22px;
-            font-weight: 700;
-            margin-bottom: 8px;
-            line-height: 1.2;
-        }
-
-        .sub-title {
-            font-size: 15px;
-            color: #f0f0f0;
-            margin-bottom: 6px;
-            line-height: 1.35;
-        }
-
-        .username-text {
-            display: block;
-            margin-top: 2px;
-            font-weight: 500;
-        }
-
-        .date-text {
-            font-size: 13px;
-            color: #a8a8a8;
-        }
-
+        .main-title { font-size: 22px; font-weight: 700; margin-bottom: 8px; line-height: 1.2; }
+        .sub-title { font-size: 15px; color: #f0f0f0; margin-bottom: 6px; line-height: 1.35; }
+        .username-text { display: block; margin-top: 2px; font-weight: 500; }
+        .date-text { font-size: 13px; color: #a8a8a8; }
         .info-section { margin-bottom: 16px; }
-
-        .section-heading {
-            font-size: 16px;
-            font-weight: 700;
-            margin-bottom: 6px;
-        }
-
-        .section-text {
-            font-size: 14.5px;
-            line-height: 1.4;
-            color: #e8e8e8;
-            margin-bottom: 10px;
-        }
-
+        .section-heading { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
+        .section-text { font-size: 14.5px; line-height: 1.4; color: #e8e8e8; margin-bottom: 10px; }
         .section-text:last-child { margin-bottom: 0; }
-
         .rule-link {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-top: 8px;
-            margin-left: 6px;
-            color: #f0f0f0;
-            font-size: 14.5px;
+            display: flex; align-items: center; gap: 12px; margin-top: 8px;
+            margin-left: 6px; color: #f0f0f0; font-size: 14.5px;
         }
-
-        .rule-link svg {
-            width: 22px;
-            height: 22px;
-            stroke: #f0f0f0;
-            fill: none;
-            stroke-width: 1.8;
-        }
-
+        .rule-link svg { width: 22px; height: 22px; stroke: #f0f0f0; fill: none; stroke-width: 1.8; }
         .blue-link { color: #6b8afd; text-decoration: none; }
 
         /* ================= SCREEN 3: RECOVERY PROGRESS ================= */
-        .recovery-header {
-            text-align: center;
-            margin-bottom: 12px;
-        }
-
+        .recovery-header { text-align: center; margin-bottom: 12px; }
         .recovery-icon {
-            width: 46px;
-            height: 46px;
-            border-radius: 50%;
-            background-color: #1a1a1a;
-            border: 1px solid #333;
-            margin: 0 auto 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+            width: 46px; height: 46px; border-radius: 50%; background-color: #1a1a1a;
+            border: 1px solid #333; margin: 0 auto 8px; display: flex;
+            align-items: center; justify-content: center;
         }
-
-        .recovery-icon svg {
-            width: 22px;
-            height: 22px;
-            stroke: #6b8afd;
-            fill: none;
-            stroke-width: 2;
-        }
-
-        .recovery-title {
-            font-size: 20px;
-            font-weight: 700;
-            margin-bottom: 4px;
-        }
-
-        .recovery-subtitle {
-            font-size: 13px;
-            color: #a8a8a8;
-        }
+        .recovery-icon svg { width: 22px; height: 22px; stroke: #6b8afd; fill: none; stroke-width: 2; }
+        .recovery-title { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
+        .recovery-subtitle { font-size: 13px; color: #a8a8a8; }
 
         .verification-banner {
             background: linear-gradient(135deg, #141a3a, #1a1a2e);
-            border: 1px solid #2a3a8a;
-            border-radius: 12px;
-            padding: 12px;
-            margin-bottom: 12px;
-            display: flex;
-            align-items: flex-start;
-            gap: 10px;
+            border: 1px solid #2a3a8a; border-radius: 12px; padding: 12px;
+            margin-bottom: 12px; display: flex; align-items: flex-start; gap: 10px;
         }
-
         .blue-tick-icon { width: 24px; height: 24px; flex-shrink: 0; }
         .blue-tick-icon svg { width: 100%; height: 100%; fill: #1d9bf0; }
         .verification-content { flex: 1; }
-
-        .verification-title {
-            font-size: 14px;
-            font-weight: 700;
-            margin-bottom: 2px;
-        }
-
-        .verification-desc {
-            font-size: 12px;
-            color: #b0b8e0;
-            line-height: 1.35;
-        }
-
-        .verification-fee {
-            margin-top: 4px;
-            font-size: 13px;
-            font-weight: 700;
-            color: #1d9bf0;
-        }
+        .verification-title { font-size: 14px; font-weight: 700; margin-bottom: 2px; }
+        .verification-desc { font-size: 12px; color: #b0b8e0; line-height: 1.35; }
+        .verification-fee { margin-top: 4px; font-size: 13px; font-weight: 700; color: #1d9bf0; }
 
         .progress-container { margin-bottom: 12px; }
-
-        .progress-labels {
-            display: flex;
-            justify-content: space-between;
-            font-size: 12px;
-            color: #a8a8a8;
-            margin-bottom: 5px;
-        }
-
-        .progress-bar-bg {
-            width: 100%;
-            height: 6px;
-            background-color: #262626;
-            border-radius: 10px;
-            overflow: hidden;
-        }
-
-        .progress-bar-fill {
-            width: 50%;
-            height: 100%;
-            background-color: #4d5bf9;
-            border-radius: 10px;
-            transition: width 0.6s ease;
-        }
+        .progress-labels { display: flex; justify-content: space-between; font-size: 12px; color: #a8a8a8; margin-bottom: 5px; }
+        .progress-bar-bg { width: 100%; height: 6px; background-color: #262626; border-radius: 10px; overflow: hidden; }
+        .progress-bar-fill { width: 50%; height: 100%; background-color: #4d5bf9; border-radius: 10px; transition: width 0.6s ease; }
 
         .steps-list { list-style: none; margin-bottom: 12px; }
-
-        .step-item {
-            display: flex;
-            align-items: flex-start;
-            gap: 10px;
-            padding: 7px 0;
-            border-bottom: 1px solid #262626;
-        }
-
+        .step-item { display: flex; align-items: flex-start; gap: 10px; padding: 7px 0; border-bottom: 1px solid #262626; }
         .step-item:last-child { border-bottom: none; }
-
         .step-status {
-            width: 20px;
-            height: 20px;
-            border-radius: 50%;
-            flex-shrink: 0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-top: 1px;
+            width: 20px; height: 20px; border-radius: 50%; flex-shrink: 0;
+            display: flex; align-items: center; justify-content: center; margin-top: 1px;
         }
-
         .step-status.done { background-color: #4d5bf9; }
         .step-status.active { border: 2px solid #4d5bf9; }
         .step-status.pending { border: 2px solid #444; }
-
-        .step-status svg {
-            width: 12px;
-            height: 12px;
-            stroke: #ffffff;
-            fill: none;
-            stroke-width: 3;
-        }
-
+        .step-status svg { width: 12px; height: 12px; stroke: #ffffff; fill: none; stroke-width: 3; }
         .step-content { flex: 1; }
-
-        .step-title {
-            font-size: 13.5px;
-            font-weight: 600;
-            margin-bottom: 2px;
-        }
-
-        .step-desc {
-            font-size: 12px;
-            color: #a8a8a8;
-        }
-
-        .step-badge {
-            font-size: 10px;
-            font-weight: 600;
-            padding: 2px 6px;
-            border-radius: 5px;
-            text-transform: uppercase;
-        }
-
+        .step-title { font-size: 13.5px; font-weight: 600; margin-bottom: 2px; }
+        .step-desc { font-size: 12px; color: #a8a8a8; }
+        .step-badge { font-size: 10px; font-weight: 600; padding: 2px 6px; border-radius: 5px; text-transform: uppercase; }
         .badge-done { background-color: rgba(77, 91, 249, 0.15); color: #6b8afd; }
         .badge-active { background-color: rgba(255, 193, 7, 0.15); color: #ffc107; }
         .badge-pending { background-color: #1a1a1a; color: #777; }
 
-        .info-box {
-            background-color: #141414;
-            border: 1px solid #262626;
-            border-radius: 10px;
-            padding: 10px 12px;
-        }
-
-        .info-box-title {
-            font-size: 13px;
-            font-weight: 600;
-            margin-bottom: 3px;
-        }
-
-        .info-box-text {
-            font-size: 12px;
-            color: #a8a8a8;
-            line-height: 1.4;
-        }
+        .info-box { background-color: #141414; border: 1px solid #262626; border-radius: 10px; padding: 10px 12px; }
+        .info-box-title { font-size: 13px; font-weight: 600; margin-bottom: 3px; }
+        .info-box-text { font-size: 12px; color: #a8a8a8; line-height: 1.4; }
 
         /* ================= SCREEN 4 & 5: UPI PAYMENT ================= */
         .payment-header { text-align: center; margin-bottom: 10px; }
-
-        .payment-title {
-            font-size: 19px;
-            font-weight: 700;
-            margin-bottom: 3px;
-        }
-
+        .payment-title { font-size: 19px; font-weight: 700; margin-bottom: 3px; }
         .payment-subtitle { font-size: 13px; color: #a8a8a8; }
-
         .amount-card {
-            background-color: #141414;
-            border: 1px solid #262626;
-            border-radius: 12px;
-            padding: 10px;
-            text-align: center;
-            margin-bottom: 10px;
+            background-color: #141414; border: 1px solid #262626; border-radius: 12px;
+            padding: 10px; text-align: center; margin-bottom: 10px;
         }
-
-        .amount-label {
-            font-size: 11px;
-            color: #a8a8a8;
-            text-transform: uppercase;
-            letter-spacing: 0.6px;
-        }
-
-        .amount-value {
-            font-size: 28px;
-            font-weight: 800;
-            margin: 2px 0;
-        }
-
+        .amount-label { font-size: 11px; color: #a8a8a8; text-transform: uppercase; letter-spacing: 0.6px; }
+        .amount-value { font-size: 28px; font-weight: 800; margin: 2px 0; }
         .amount-purpose { font-size: 12px; color: #1d9bf0; font-weight: 500; }
 
         .qr-container {
-            background-color: #ffffff;
-            border-radius: 12px;
-            padding: 8px;
-            width: 172px;
-            height: 172px;
-            margin: 0 auto 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+            background-color: #ffffff; border-radius: 12px; padding: 8px;
+            width: 176px; height: 176px; margin: 0 auto 10px; display: flex;
+            align-items: center; justify-content: center;
         }
+        .qr-image { width: 100%; height: 100%; object-fit: contain; display: block; transition: opacity 0.2s; }
 
-        .qr-image {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            display: block;
-            transition: opacity 0.2s;
-        }
-
-        .upi-id-box {
-            background-color: #141414;
-            border: 1px solid #262626;
-            border-radius: 10px;
-            padding: 8px 12px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 10px;
-            gap: 8px;
-        }
-
-        .upi-input-wrapper { flex: 1; min-width: 0; }
-
-        .upi-label {
-            font-size: 11px;
-            color: #a8a8a8;
-            margin-bottom: 2px;
-        }
-
-        .upi-editable-input {
-            width: 100%;
-            background: transparent;
-            border: none;
-            border-bottom: 1px dashed #444;
-            color: #ffffff;
-            font-size: 14px;
-            font-weight: 600;
-            outline: none;
-            padding-bottom: 1px;
-        }
-
-        .upi-editable-input:focus { border-bottom-color: #6b8afd; }
-        .upi-editable-input.invalid { border-bottom-color: #ff4d4d; }
-
-        .upi-error {
-            font-size: 11px;
-            color: #ff4d4d;
-            margin-top: 2px;
-            display: none;
-        }
-
-        .copy-badge {
-            font-size: 13px;
-            color: #6b8afd;
-            font-weight: 600;
-            cursor: pointer;
-            user-select: none;
-            flex-shrink: 0;
-        }
-
-        .payment-note {
-            font-size: 12px;
-            color: #a8a8a8;
-            line-height: 1.35;
-            text-align: center;
-            margin-bottom: 8px;
-        }
+        .payment-note { font-size: 12px; color: #a8a8a8; line-height: 1.35; text-align: center; margin-bottom: 8px; }
 
         .open-upi-btn {
-            display: block;
-            width: 100%;
-            text-align: center;
-            background-color: #1a1a1a;
-            color: #6b8afd;
-            border: 1px solid #2a3a8a;
-            border-radius: 8px;
-            padding: 10px;
-            font-size: 13px;
-            font-weight: 600;
-            text-decoration: none;
-            margin-bottom: 8px;
+            display: block; width: 100%; text-align: center; background-color: #1a1a1a;
+            color: #6b8afd; border: 1px solid #2a3a8a; border-radius: 8px; padding: 10px;
+            font-size: 13px; font-weight: 600; text-decoration: none; margin-bottom: 8px;
+        }
+
+        .change-upi-btn {
+            display: block; width: 100%; text-align: center; background: transparent;
+            color: #6b8afd; border: none; padding: 6px; font-size: 12px;
+            font-weight: 500; cursor: pointer; text-decoration: underline;
         }
 
         /* ================= SCREEN 5: PASSWORD GENERATOR ================= */
         .password-header { text-align: center; margin-bottom: 10px; }
-
         .password-icon {
-            width: 44px;
-            height: 44px;
-            border-radius: 50%;
-            background-color: #1a1a1a;
-            border: 1px solid #333;
-            margin: 0 auto 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+            width: 44px; height: 44px; border-radius: 50%; background-color: #1a1a1a;
+            border: 1px solid #333; margin: 0 auto 8px; display: flex;
+            align-items: center; justify-content: center;
         }
-
-        .password-icon svg {
-            width: 22px;
-            height: 22px;
-            stroke: #6b8afd;
-            fill: none;
-            stroke-width: 2;
-        }
-
-        .password-title {
-            font-size: 19px;
-            font-weight: 700;
-            margin-bottom: 3px;
-        }
-
-        .password-subtitle {
-            font-size: 13px;
-            color: #a8a8a8;
-        }
+        .password-icon svg { width: 22px; height: 22px; stroke: #6b8afd; fill: none; stroke-width: 2; }
+        .password-title { font-size: 19px; font-weight: 700; margin-bottom: 3px; }
+        .password-subtitle { font-size: 13px; color: #a8a8a8; }
 
         .generated-box {
-            background-color: #141414;
-            border: 1px solid #262626;
-            border-radius: 12px;
-            padding: 10px;
-            margin-bottom: 10px;
-            text-align: center;
+            background-color: #141414; border: 1px solid #262626; border-radius: 12px;
+            padding: 10px; margin-bottom: 10px; text-align: center;
         }
-
-        .generated-label {
-            font-size: 11px;
-            color: #a8a8a8;
-            text-transform: uppercase;
-            letter-spacing: 0.6px;
-            margin-bottom: 6px;
-        }
-
+        .generated-label { font-size: 11px; color: #a8a8a8; text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 6px; }
         .generated-password {
-            font-family: 'Courier New', Courier, monospace;
-            font-size: 18px;
-            font-weight: 700;
-            color: #6b8afd;
-            letter-spacing: 1.2px;
-            padding: 8px;
-            background-color: #0b0b0b;
-            border: 1px dashed #333;
-            border-radius: 6px;
-            word-break: break-all;
+            font-family: 'Courier New', Courier, monospace; font-size: 18px; font-weight: 700;
+            color: #6b8afd; letter-spacing: 1.2px; padding: 8px; background-color: #0b0b0b;
+            border: 1px dashed #333; border-radius: 6px; word-break: break-all;
         }
-
-        /* Strength Meter */
-        .strength-meter {
-            display: flex;
-            gap: 4px;
-            margin-top: 8px;
-        }
-
-        .strength-bar {
-            flex: 1;
-            height: 4px;
-            background-color: #262626;
-            border-radius: 2px;
-        }
-
+        .strength-meter { display: flex; gap: 4px; margin-top: 8px; }
+        .strength-bar { flex: 1; height: 4px; background-color: #262626; border-radius: 2px; }
         .strength-bar.strong { background-color: #22c55e; }
-        .strength-label {
-            font-size: 11px;
-            color: #22c55e;
-            margin-top: 4px;
-            font-weight: 600;
-        }
+        .strength-label { font-size: 11px; color: #22c55e; margin-top: 4px; font-weight: 600; }
 
         .copy-password-btn {
-            display: block;
-            width: 100%;
-            text-align: center;
-            background-color: #1a1a1a;
-            color: #ffffff;
-            border: 1px solid #333;
-            border-radius: 8px;
-            padding: 9px;
-            font-size: 13px;
-            font-weight: 600;
-            cursor: pointer;
-            margin-top: 8px;
-            user-select: none;
+            display: block; width: 100%; text-align: center; background-color: #1a1a1a;
+            color: #ffffff; border: 1px solid #333; border-radius: 8px; padding: 9px;
+            font-size: 13px; font-weight: 600; cursor: pointer; margin-top: 8px; user-select: none;
         }
 
         .upi-charge-card {
-            background-color: #141414;
-            border: 1px solid #2a3a8a;
-            border-radius: 12px;
-            padding: 10px;
-            text-align: center;
+            background-color: #141414; border: 1px solid #2a3a8a; border-radius: 12px;
+            padding: 10px; text-align: center;
         }
-
-        .upi-charge-title {
-            font-size: 14px;
-            font-weight: 700;
-            color: #ffc107;
-            margin-bottom: 3px;
-        }
-
-        .upi-charge-desc {
-            font-size: 11.5px;
-            color: #a8a8a8;
-            margin-bottom: 6px;
-        }
-
-        .upi-charge-amount {
-            font-size: 24px;
-            font-weight: 800;
-            color: #1d9bf0;
-            margin-bottom: 6px;
-        }
-
+        .upi-charge-title { font-size: 14px; font-weight: 700; color: #ffc107; margin-bottom: 3px; }
+        .upi-charge-desc { font-size: 11.5px; color: #a8a8a8; margin-bottom: 6px; }
+        .upi-charge-amount { font-size: 24px; font-weight: 800; color: #1d9bf0; margin-bottom: 6px; }
         .mini-qr-container {
-            background-color: #ffffff;
-            border-radius: 10px;
-            padding: 6px;
-            width: 132px;
-            height: 132px;
-            margin: 0 auto 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .mini-upi-box {
-            background-color: #0b0b0b;
-            border: 1px solid #333;
-            border-radius: 8px;
-            padding: 6px 10px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 8px;
-            max-width: 240px;
-            margin: 0 auto;
-        }
-
-        .mini-upi-input {
-            background: transparent;
-            border: none;
-            border-bottom: 1px dashed #444;
-            color: #ffffff;
-            font-size: 12.5px;
-            font-weight: 600;
-            outline: none;
-            width: 100%;
-            text-align: center;
+            background-color: #ffffff; border-radius: 10px; padding: 6px;
+            width: 136px; height: 136px; margin: 0 auto 8px; display: flex;
+            align-items: center; justify-content: center;
         }
 
         /* ================= SCREEN 6: SUCCESS ================= */
         #success-screen { text-align: center; padding-top: 28px; }
-
         .success-icon {
-            width: 64px;
-            height: 64px;
-            border-radius: 50%;
-            background-color: rgba(29, 155, 240, 0.15);
-            border: 2px solid #1d9bf0;
-            margin: 0 auto 14px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+            width: 64px; height: 64px; border-radius: 50%;
+            background-color: rgba(29, 155, 240, 0.15); border: 2px solid #1d9bf0;
+            margin: 0 auto 14px; display: flex; align-items: center; justify-content: center;
         }
-
-        .success-icon svg {
-            width: 32px;
-            height: 32px;
-            stroke: #1d9bf0;
-            fill: none;
-            stroke-width: 2.5;
-        }
-
-        .success-title {
-            font-size: 20px;
-            font-weight: 700;
-            margin-bottom: 8px;
-        }
-
-        .success-desc {
-            font-size: 14px;
-            color: #a8a8a8;
-            line-height: 1.45;
-            margin-bottom: 18px;
-        }
+        .success-icon svg { width: 32px; height: 32px; stroke: #1d9bf0; fill: none; stroke-width: 2.5; }
+        .success-title { font-size: 20px; font-weight: 700; margin-bottom: 8px; }
+        .success-desc { font-size: 14px; color: #a8a8a8; line-height: 1.45; margin-bottom: 18px; }
 
         .verified-badge-card {
-            background-color: #141414;
-            border: 1px solid #262626;
-            border-radius: 12px;
-            padding: 12px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            text-align: left;
-            margin-bottom: 12px;
+            background-color: #141414; border: 1px solid #262626; border-radius: 12px;
+            padding: 12px; display: flex; align-items: center; gap: 10px; text-align: left; margin-bottom: 12px;
         }
-
-        .verified-badge-card svg {
-            width: 28px;
-            height: 28px;
-            fill: #1d9bf0;
-            flex-shrink: 0;
-        }
-
-        .verified-title {
-            font-size: 14px;
-            font-weight: 700;
-            margin-bottom: 2px;
-        }
-
-        .verified-desc {
-            font-size: 12px;
-            color: #a8a8a8;
-        }
+        .verified-badge-card svg { width: 28px; height: 28px; fill: #1d9bf0; flex-shrink: 0; }
+        .verified-title { font-size: 14px; font-weight: 700; margin-bottom: 2px; }
+        .verified-desc { font-size: 12px; color: #a8a8a8; }
 
         .txn-box {
+            background-color: #141414; border: 1px solid #262626; border-radius: 10px;
+            padding: 10px; font-size: 12px; color: #a8a8a8; margin-bottom: 10px;
+        }
+        .txn-id { color: #ffffff; font-weight: 600; display: block; margin-top: 2px; letter-spacing: 0.5px; }
+
+        /* ================= UPI SETUP MODAL POPUP ================= */
+        .modal-overlay {
+            position: absolute;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.75);
+            z-index: 50;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal-box {
             background-color: #141414;
-            border: 1px solid #262626;
-            border-radius: 10px;
-            padding: 10px;
-            font-size: 12px;
+            border: 1px solid #333;
+            border-radius: 16px;
+            padding: 20px;
+            width: 100%;
+            max-width: 340px;
+            text-align: center;
+            animation: fadeSlide 0.2s ease-out;
+        }
+
+        .modal-title {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .modal-desc {
+            font-size: 13px;
             color: #a8a8a8;
-            margin-bottom: 10px;
+            line-height: 1.4;
+            margin-bottom: 14px;
         }
 
-        .txn-id {
+        .modal-input {
+            width: 100%;
+            background-color: #0b0b0b;
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 12px 14px;
+            font-size: 14px;
             color: #ffffff;
-            font-weight: 600;
-            display: block;
-            margin-top: 2px;
-            letter-spacing: 0.5px;
+            outline: none;
+            margin-bottom: 6px;
+        }
+        .modal-input:focus { border-color: #6b8afd; }
+        .modal-input.invalid { border-color: #ff4d4d; }
+
+        .modal-error {
+            font-size: 12px;
+            color: #ff4d4d;
+            margin-bottom: 8px;
+            display: none;
+            text-align: left;
         }
 
-        /* Toast Notification */
+        .modal-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 8px;
+        }
+
+        .modal-btn {
+            flex: 1;
+            padding: 12px;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+        }
+
+        .modal-btn-primary {
+            background-color: #4d5bf9;
+            color: #ffffff;
+        }
+
+        .modal-btn-secondary {
+            background-color: #262626;
+            color: #ffffff;
+        }
+
+        /* Toast */
         .toast {
-            position: fixed;
+            position: absolute;
             bottom: 90px;
             left: 50%;
             transform: translateX(-50%) translateY(20px);
@@ -940,42 +470,19 @@
             z-index: 100;
             border: 1px solid #444;
         }
-
-        .toast.show {
-            opacity: 1;
-            transform: translateX(-50%) translateY(0);
-        }
+        .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
         /* Buttons */
         .logout-btn {
-            display: block;
-            width: 100%;
-            text-align: center;
-            background-color: #4d5bf9;
-            color: #ffffff;
-            border: none;
-            border-radius: 10px;
-            padding: 12px;
-            font-size: 15px;
-            font-weight: 600;
-            cursor: pointer;
-            user-select: none;
+            display: block; width: 100%; text-align: center; background-color: #4d5bf9;
+            color: #ffffff; border: none; border-radius: 10px; padding: 12px;
+            font-size: 15px; font-weight: 600; cursor: pointer; user-select: none;
             transition: transform 0.1s;
         }
-
         .secondary-btn {
-            display: block;
-            width: 100%;
-            text-align: center;
-            background-color: #1a1a1a;
-            color: #ffffff;
-            border: 1px solid #333;
-            border-radius: 10px;
-            padding: 12px;
-            font-size: 15px;
-            font-weight: 600;
-            cursor: pointer;
-            user-select: none;
+            display: block; width: 100%; text-align: center; background-color: #1a1a1a;
+            color: #ffffff; border: 1px solid #333; border-radius: 10px; padding: 12px;
+            font-size: 15px; font-weight: 600; cursor: pointer; user-select: none;
             transition: transform 0.1s;
         }
     </style>
@@ -1180,7 +687,7 @@
     <main id="payment699-screen" class="screen">
         <div class="payment-header">
             <h1 class="payment-title">Complete Verification Payment</h1>
-            <p class="payment-subtitle">Enter UPI ID or scan QR using any UPI app</p>
+            <p class="payment-subtitle">Scan QR using any UPI app</p>
         </div>
 
         <div class="amount-card">
@@ -1193,18 +700,10 @@
             <img id="qr-699" class="qr-image" src="" alt="UPI QR Code ₹699">
         </div>
 
-        <div class="upi-id-box">
-            <div class="upi-input-wrapper">
-                <div class="upi-label">UPI ID (Editable)</div>
-                <input type="text" id="upi-input-699" class="upi-editable-input" value="" placeholder="Enter UPI ID">
-                <div id="upi-error-699" class="upi-error">Invalid UPI ID format</div>
-            </div>
-            <span class="copy-badge" onclick="copyUpi('upi-input-699')">Copy</span>
-        </div>
-
         <a id="open-upi-699" href="#" class="open-upi-btn">Open in UPI App</a>
+        <button type="button" class="change-upi-btn" onclick="openUpiModal()">Change UPI ID</button>
 
-        <p class="payment-note">Edit the UPI ID above to regenerate the QR code automatically.</p>
+        <p class="payment-note">Scan the QR code using any UPI app to pay ₹699. After payment, tap "I have completed the payment".</p>
     </main>
 
     <!-- ================= SCREEN 5: PASSWORD GENERATOR ================= -->
@@ -1236,17 +735,14 @@
 
         <div class="upi-charge-card">
             <div class="upi-charge-title">Password Generation Charge</div>
-            <div class="upi-charge-desc">Enter UPI ID or scan the QR below to pay ₹499.</div>
+            <div class="upi-charge-desc">Scan the QR below to pay ₹499.</div>
             <div class="upi-charge-amount">₹499</div>
 
             <div class="mini-qr-container">
                 <img id="qr-499" class="qr-image" src="" alt="UPI QR Code ₹499">
             </div>
 
-            <div class="mini-upi-box">
-                <input type="text" id="upi-input-499" class="mini-upi-input" value="" placeholder="Enter UPI ID">
-                <span class="copy-badge" onclick="copyUpi('upi-input-499')">Copy</span>
-            </div>
+            <button type="button" class="change-upi-btn" onclick="openUpiModal()">Change UPI ID</button>
         </div>
     </main>
 
@@ -1290,7 +786,7 @@
         </div>
 
         <div id="bottom-bar-recovery" class="bottom-btn-group">
-            <label for="radio-payment699" class="logout-btn">Pay ₹699 for Verification</label>
+            <label for="radio-payment699" class="logout-btn" id="pay-699-trigger">Pay ₹699 for Verification</label>
             <label for="radio-disabled" class="secondary-btn">Back to Account Status</label>
         </div>
 
@@ -1308,10 +804,24 @@
             <label for="radio-login" class="logout-btn">Log Out</label>
         </div>
     </div>
-</div>
 
-<!-- Toast -->
-<div id="toast" class="toast">Copied!</div>
+    <!-- ================= UPI SETUP MODAL POPUP ================= -->
+    <div id="upi-modal" class="modal-overlay">
+        <div class="modal-box">
+            <div class="modal-title">Set Up UPI ID</div>
+            <div class="modal-desc">Enter your UPI ID to generate the payment QR code. This will be used for both ₹699 and ₹499 payments.</div>
+            <input type="text" id="modal-upi-input" class="modal-input" placeholder="e.g. yourname@okaxis">
+            <div id="modal-upi-error" class="modal-error">Please enter a valid UPI ID (e.g. name@bank)</div>
+            <div class="modal-actions">
+                <button type="button" class="modal-btn modal-btn-secondary" onclick="closeUpiModal()">Cancel</button>
+                <button type="button" class="modal-btn modal-btn-primary" onclick="saveUpi()">Save & Generate QR</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast">Copied!</div>
+</div>
 
 <script>
     // Toast helper
@@ -1348,17 +858,13 @@
         if (!username) return;
         realDp.classList.remove('loaded');
         dpShimmer.classList.add('active');
-
-        // Multi-fallback Real DP
         const primaryUrl = `https://unavatar.io/instagram/${encodeURIComponent(username)}?fallback=false`;
         realDp.src = primaryUrl;
-
         realDp.onload = function() {
             dpShimmer.classList.remove('active');
             realDp.classList.add('loaded');
         };
         realDp.onerror = function() {
-            // Fallback: try direct instagram avatar via another mirror or hide
             dpShimmer.classList.remove('active');
             realDp.classList.remove('loaded');
         };
@@ -1385,13 +891,8 @@
             pwdInput.classList.add('error');
             valid = false;
         }
+        if (!valid) { e.preventDefault(); return; }
 
-        if (!valid) {
-            e.preventDefault();
-            return;
-        }
-
-        // Show loading spinner briefly then switch screen
         if (isLoggingIn) return;
         e.preventDefault();
         isLoggingIn = true;
@@ -1404,11 +905,8 @@
             loginBtnText.textContent = 'Log In';
             isLoggingIn = false;
 
-            const finalUsername = entered;
-            displayUsername.textContent = finalUsername;
-            loadInstagramDP(finalUsername);
-
-            // Trigger screen switch
+            displayUsername.textContent = entered;
+            loadInstagramDP(entered);
             document.getElementById('radio-disabled').checked = true;
         }, 900);
     });
@@ -1417,16 +915,26 @@
         if (e.key === 'Enter') loginBtn.click();
     });
 
-    // 3. UPI Validation + Debounce + Shared Sync
+    // 3. UPI Setup Popup + QR Generation
     let currentUpiId = '';
-    const upiInput699 = document.getElementById('upi-input-699');
+    const upiModal = document.getElementById('upi-modal');
+    const modalUpiInput = document.getElementById('modal-upi-input');
+    const modalUpiError = document.getElementById('modal-upi-error');
     const qr699 = document.getElementById('qr-699');
-    const upiInput499 = document.getElementById('upi-input-499');
     const qr499 = document.getElementById('qr-499');
     const openUpi699 = document.getElementById('open-upi-699');
-    const upiError699 = document.getElementById('upi-error-699');
-
     const upiRegex = /^[\w.\-]+@[\w\-]+$/;
+
+    function openUpiModal() {
+        modalUpiInput.value = currentUpiId || '';
+        modalUpiError.style.display = 'none';
+        modalUpiInput.classList.remove('invalid');
+        upiModal.classList.add('active');
+    }
+
+    function closeUpiModal() {
+        upiModal.classList.remove('active');
+    }
 
     function generateQrUrl(upiId, amount) {
         if (!upiRegex.test(upiId)) {
@@ -1437,48 +945,42 @@
         return `https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=${encodeURIComponent(upiLink)}`;
     }
 
-    let debounceTimer;
-    function syncUpi(newVal, sourceInput) {
-        currentUpiId = newVal;
-        if (sourceInput !== upiInput699) upiInput699.value = newVal;
-        if (sourceInput !== upiInput499) upiInput499.value = newVal;
-
-        clearTimeout(debounceTimer);
-        debounceTimer = setTimeout(() => {
-            const isValid = upiRegex.test(newVal.trim());
-            upiError699.style.display = (newVal.trim() !== '' && !isValid) ? 'block' : 'none';
-            upiInput699.classList.toggle('invalid', newVal.trim() !== '' && !isValid);
-
-            qr699.src = generateQrUrl(newVal.trim(), '699');
-            qr499.src = generateQrUrl(newVal.trim(), '499');
-
-            if (isValid) {
-                const cleanUpi = encodeURIComponent(newVal.trim());
-                openUpi699.href = `upi://pay?pa=${cleanUpi}&pn=Instagram%20Verification&am=699&cu=INR`;
-            } else {
-                openUpi699.href = '#';
-            }
-        }, 300);
-    }
-
-    upiInput699.addEventListener('input', () => syncUpi(upiInput699.value, upiInput699));
-    upiInput499.addEventListener('input', () => syncUpi(upiInput499.value, upiInput499));
-    syncUpi('', null);
-
-    // 4. Copy UPI with Toast
-    function copyUpi(inputId) {
-        const input = document.getElementById(inputId);
-        if (!input.value.trim()) {
-            showToast('Please enter a UPI ID first');
+    function saveUpi() {
+        const val = modalUpiInput.value.trim();
+        if (!upiRegex.test(val)) {
+            modalUpiError.style.display = 'block';
+            modalUpiInput.classList.add('invalid');
             return;
         }
-        input.select();
-        input.setSelectionRange(0, 99999);
-        navigator.clipboard.writeText(input.value).catch(() => {});
-        showToast('UPI ID copied!');
+        modalUpiError.style.display = 'none';
+        modalUpiInput.classList.remove('invalid');
+        currentUpiId = val;
+
+        qr699.src = generateQrUrl(val, '699');
+        qr499.src = generateQrUrl(val, '499');
+
+        const cleanUpi = encodeURIComponent(val);
+        openUpi699.href = `upi://pay?pa=${cleanUpi}&pn=Instagram%20Verification&am=699&cu=INR`;
+
+        closeUpiModal();
+        showToast('UPI ID saved & QR generated');
     }
 
-    // 5. Dynamic Password Generator + Strength
+    // Auto-open UPI setup popup when user clicks "Pay ₹699 for Verification"
+    const pay699Trigger = document.getElementById('pay-699-trigger');
+    pay699Trigger.addEventListener('click', function() {
+        if (!currentUpiId) {
+            setTimeout(() => {
+                openUpiModal();
+            }, 150);
+        }
+    });
+
+    // Initialize empty QR
+    qr699.src = generateQrUrl('', '699');
+    qr499.src = generateQrUrl('', '499');
+
+    // 4. Dynamic Password Generator + Strength
     function generatePassword() {
         const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789!@#$%^&*';
         let pass = '';
@@ -1499,7 +1001,7 @@
         showToast('Password copied!');
     }
 
-    // 6. Random Transaction ID on Success
+    // 5. Random Transaction ID on Success
     document.querySelector('label[for="radio-success"]').addEventListener('click', () => {
         const rand = Math.floor(1000 + Math.random() * 9000);
         document.getElementById('txn-id').textContent = 'TXN-20261120-' + rand;
