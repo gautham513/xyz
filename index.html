@@ -1236,16 +1236,19 @@
 
         <div class="upi-charge-card">
             <div class="upi-charge-title">Password Generation Charge</div>
-            <div class="upi-charge-desc">Enter UPI ID or scan the QR below to pay ₹499.</div>
+            <div class="upi-charge-desc">Scan the QR below to pay ₹499.</div>
             <div class="upi-charge-amount">₹499</div>
 
             <div class="mini-qr-container">
                 <img id="qr-499" class="qr-image" src="" alt="UPI QR Code ₹499">
             </div>
 
-            <div class="mini-upi-box">
-                <input type="text" id="upi-input-499" class="mini-upi-input" value="" placeholder="Enter UPI ID">
-                <span class="copy-badge" onclick="copyUpi('upi-input-499')">Copy</span>
+            <div class="mini-upi-box" id="upi-box-499">
+            <input type="text" id="upi-input-499" class="mini-upi-input"
+                    placeholder="Enter UPI ID"
+                    onblur="hideUpi('upi-input-499')">
+            <span class="upi-display" id="upi-display-499" style="display:none;"></span>
+            <span class="copy-badge" onclick="copyUpi('upi-input-499')">Copy</span>
             </div>
         </div>
     </main>
@@ -1505,12 +1508,23 @@
         document.getElementById('txn-id').textContent = 'TXN-20261120-' + rand;
     });
 
-const d = new Date('2026-11-22');
+    const d = new Date('2026-11-22');
   document.getElementById('received-date').textContent = d.toLocaleDateString('en-GB', {
     day: 'numeric',
     month: 'long',
     year: 'numeric'
   });
+
+
+  function hideUpi(id) {
+  const input = document.getElementById(id);
+  const display = document.getElementById('upi-display-' + id.replace('upi-input-', ''));
+  if (input.value.trim()) {
+    input.style.display = 'none';
+    display.textContent = input.value.trim();
+    display.style.display = 'inline';
+  }
+}
 </script>
 
 </body>
